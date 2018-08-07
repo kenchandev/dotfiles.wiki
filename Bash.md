@@ -1,0 +1,1 @@
+http://www.softpanorama.org/Scripting/Shellorama/Control_structures/pipes_in_loops.shtml
