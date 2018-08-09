@@ -13,3 +13,10 @@ https://stackoverflow.com/questions/18491548/rsync-create-all-missing-parent-dir
 https://stackoverflow.com/questions/160204/how-to-use-ditto-on-os-x-to-work-like-cp-a-on-linux
 
 https://stackoverflow.com/questions/5311956/remove-first-directory-components-from-path-of-file
+
+
+
+
+
+https://github.com/siriniok/dotfiles
+https://github.com/denysdovhan/bash-handbook
