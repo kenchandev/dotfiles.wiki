@@ -16,6 +16,8 @@ https://stackoverflow.com/questions/5311956/remove-first-directory-components-fr
 
 https://superuser.com/questions/940498/how-to-disable-set-e-for-an-individual-command
 
+https://stackoverflow.com/questions/26482912/shell-script-whats-the-difference-between-using-test-and-if-statement
+
 
 
 
