@@ -14,6 +14,7 @@ https://stackoverflow.com/questions/160204/how-to-use-ditto-on-os-x-to-work-like
 
 https://stackoverflow.com/questions/5311956/remove-first-directory-components-from-path-of-file
 
+https://superuser.com/questions/940498/how-to-disable-set-e-for-an-individual-command
 
 
 
